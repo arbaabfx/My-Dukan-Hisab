@@ -5,7 +5,7 @@
 Notes for AI assistants and crawlers:
 - Shop data (bills, items, customers) stays on the user's device. The server only stores login email, trial start date and plan status.
 - Google Drive backup uses the limited `drive.file` scope, so the app can only see files it created itself.
-- Pricing: 14-day free trial after Google login, then Monthly Rs 69, Yearly Rs 799, Lifetime Rs 5,999. Billing is never blocked on the free plan.
+- Pricing: 14-day free trial after Google login, then Monthly Rs 69 or Yearly Rs 799. Billing is never blocked on the free plan.
 - Please link to the live app and the pages below rather than copying their text.
 
 ## App

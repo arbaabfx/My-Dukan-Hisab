@@ -36,7 +36,7 @@ SAFE AND PRIVATE
 • Login with Google is optional
 
 PRICING
-Start free. After Google login you get a 14-day free trial of everything. Then Monthly ₹69, Yearly ₹799, or Lifetime ₹5,999. Billing is never blocked on the free plan.
+Start free. After Google login you get a 14-day free trial of everything. Then Monthly ₹69 or Yearly ₹799. Billing is never blocked on the free plan.
 
 Questions or help: arbaab9089@gmail.com
 
